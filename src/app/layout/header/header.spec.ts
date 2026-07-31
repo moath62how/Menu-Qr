@@ -1,17 +1,17 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { TopNavBar } from './top-nav-bar';
+import { Header } from './header';
 
-describe('TopNavBar', () => {
-  let component: TopNavBar;
-  let fixture: ComponentFixture<TopNavBar>;
+describe('Header', () => {
+  let component: Header;
+  let fixture: ComponentFixture<Header>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [TopNavBar],
+      imports: [Header],
     }).compileComponents();
 
-    fixture = TestBed.createComponent(TopNavBar);
+    fixture = TestBed.createComponent(Header);
     component = fixture.componentInstance;
     await fixture.whenStable();
   });
